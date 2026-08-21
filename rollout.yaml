@@ -2,7 +2,7 @@ apiVersion: argoproj.io/v1alpha1
 kind: Rollout
 metadata:
   name: my-app-rollout
-  namespace: default
+  namespace: openshift-gitops
 spec:
   replicas: 5
   strategy:
